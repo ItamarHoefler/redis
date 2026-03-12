@@ -4141,6 +4141,7 @@ void hotkeyStatsPostCurrentCmd(hotkeyStats *hotkeys);
 size_t hotkeysGetMemoryUsage(hotkeyStats *hotkeys);
 
 /* Commands prototypes */
+void pastenCommand(client *c);
 void authCommand(client *c);
 void pingCommand(client *c);
 void echoCommand(client *c);
